@@ -1,0 +1,104 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  width: 100%;
+
+  background: rgba(255, 255, 255, 0.95);
+
+  backdrop-filter: blur(10px);
+
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+  height: 75px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 40px;
+}
+
+/* LOGO */
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+/* DESKTOP LINKS */
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+
+  margin-left: auto;
+}
+
+.nav-links a {
+  color: var(--muted);
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--text);
+}
+
+/* BUTTON */
+
+.btn {
+  margin-left: 20px;
+}
+
+/* MOBILE BUTTON */
+
+.nav-toggle {
+  display: none;
+
+  border: none;
+  background: transparent;
+
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* MOBILE MENU */
+
+.nav-mobile {
+  display: none;
+
+  flex-direction: column;
+  gap: 20px;
+
+  padding: 20px 40px;
+
+  background: white;
+
+  border-top: 1px solid var(--border);
+}
+
+.nav-mobile.active {
+  display: flex;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .nav-links,
+  .btn {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: block;
+
+    margin-left: auto;
+  }
+
+  .nav-inner {
+    gap: 0;
+  }
+}
